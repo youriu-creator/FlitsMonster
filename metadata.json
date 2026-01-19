@@ -1,0 +1,7 @@
+{
+  "name": "FlitsMonster",
+  "description": "Een moderne, strakke app voor het melden van flitsers en verkeerscontroles in Nederland. Geïnspireerd op Flitsmeister, gebouwd voor snelheid en overzicht.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
