@@ -7,7 +7,7 @@ export enum ReportCategory {
   OBSTACLE = 'Obstakel'
 }
 
-export interface FlitsterReport {
+export interface FlitsReport {
   id: string;
   category: ReportCategory;
   location: {

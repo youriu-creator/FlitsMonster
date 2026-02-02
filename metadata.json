@@ -1,6 +1,6 @@
 {
-  "name": "FlitsMonster",
-  "description": "Een moderne, strakke app voor het melden van flitsers en verkeerscontroles in Nederland. Geïnspireerd op Flitsmeister, gebouwd voor snelheid en overzicht.",
+  "name": "FlitsGoeroe",
+  "description": "Een moderne, strakke app voor het signaleren van flitsmeldingen op de weg. Geïnspireerd op Flitsmeister, met een eigen geel-zwarte identiteit.",
   "requestFramePermissions": [
     "geolocation"
   ]
