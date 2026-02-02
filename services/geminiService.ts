@@ -7,14 +7,14 @@ export const getRoadInsights = async (reportsCount: number) => {
   try {
     const response = await ai.models.generateContent({
       model: 'gemini-3-flash-preview',
-      contents: `Geef een korte, krachtige waarschuwing of tip voor een Nederlandse automobilist op basis van ${reportsCount} actieve meldingen in de regio. Houd het onder de 15 woorden en gebruik een stoere, "FlitsMonster" toon.`,
+      contents: `Geef een korte, krachtige waarschuwing of tip voor een Nederlandse automobilist op basis van ${reportsCount} actieve flitsmeldingen in de regio. Houd het onder de 15 woorden en gebruik een wijze, kalme "FlitsGoeroe" toon — alsof een zen-meester je waarschuwt.`,
       config: {
-        systemInstruction: "Je bent de AI assistent van de app FlitsMonster. Je praat in korte, krachtige Nederlandse zinnen. Je bent alert en behulpzaam."
+        systemInstruction: "Je bent de AI assistent van de app FlitsGoeroe. Je praat in korte, wijze Nederlandse zinnen. Je bent kalm, alert en behulpzaam als een goeroe die alles ziet."
       }
     });
     return response.text;
   } catch (error) {
     console.error("Gemini Error:", error);
-    return "Monsterlijk veel grip op de weg vandaag. Blijf alert!";
+    return "De goeroe ziet alles. Rij bewust, rij veilig.";
   }
 };
